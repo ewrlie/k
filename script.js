@@ -1,4 +1,11 @@
-const message = `I don’t even know if you’ll ever read this.\nBut if you do… I just want you to know, I still think about you sometimes.\n\nWe both tried. We both cared. But the universe just never gave us enough space to become “us.”\n\nI just wonder… if we had met at a different point in life, would the ending have been different?\n\nAnyway, I hope you're doing okay, even though we’re not in each other’s lives anymore.`;
+const message = `Дорогой, я рада, что ты это читаешь.
+Сегодня ровно 2 месяца с того дня, как мы впервые сказали, что любим.
+Мы знали друг друга практически всю жизнь, но разминулись. И вот, во Вселенной мы встретились снова.
+Верю, что все не случайно. А еще верю, что мы сошлись так неожиданно и быстро потому, что были очень нужны друг другу.
+Спасибо, что ты есть в моей жизни. Что ежедневно я могу ощущать твою поддержку и любовь. И в ответ дарить тебе свою.
+Ты подарил мне величайшее счастье, всегда был добр и заботлив. И думая отебе, я знаю, что мы все на свете можем преодолеть, чтобы быть вместе.
+Наверное, никто не может быть настолько счастлив, как мы можем быть (и будем) вместе.\n
+Благодарю тебя за все и очень скучаю, мой особенный, любимый человек.`;
 
 function showLetter() {
   document.getElementById("introText").style.opacity = 0;
